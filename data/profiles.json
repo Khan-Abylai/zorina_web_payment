@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mfuefe42f8uzvoepfgs",
+    "customerId": "test_1758501563186",
+    "timestamp": "2025-09-22T00:39:23.186Z",
+    "ip": "::1",
+    "userAgent": "curl/8.7.1",
+    "customerName": "Анна Иванова",
+    "phoneNumber": "+15551234567"
+  },
+  {
+    "id": "mfuephngiz1easee0t",
+    "customerId": "test123",
+    "timestamp": "2025-09-22T00:47:14.332Z",
+    "ip": "::1",
+    "userAgent": "curl/8.7.1",
+    "customerName": "Test User",
+    "phoneNumber": "+15551234567"
+  },
+  {
+    "id": "mgejh5elo2nd6dvj1l",
+    "customerId": "test_1759719366813",
+    "timestamp": "2025-10-06T02:56:06.813Z",
+    "ip": "::1",
+    "userAgent": "curl/8.7.1",
+    "customerName": "Test User",
+    "phoneNumber": "+15551234567"
+  },
+  {
+    "id": "mgejlx56hycwhlgofau",
+    "customerId": "test_1759719589386",
+    "timestamp": "2025-10-06T02:59:49.386Z",
+    "ip": "::1",
+    "userAgent": "node-fetch",
+    "customerName": "Test User",
+    "phoneNumber": "+15551234567"
+  }
+]
